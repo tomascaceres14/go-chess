@@ -146,4 +146,3 @@ func (b *Board) String() string {
 
 	return output
 }
-
