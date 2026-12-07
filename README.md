@@ -4,6 +4,7 @@
 
 The project consists of two main parts:
 
+
 ## 1. The Engine
 
 A fully-functional, object-oriented chess engine that can be used as a standalone Go module into any project.
